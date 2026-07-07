@@ -1,0 +1,6 @@
+name_L="L"
+name_L=ord(name_L)
+print("The ASCIIVALUE OF L:", name_L)
+ascii_chr=98
+ascii_chr=chr(ascii_chr)
+print("The CHARACTER OF 98:", ascii_chr)

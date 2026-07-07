@@ -1,0 +1,11 @@
+#10,5
+input_ab=input("Enter two values:").split(",")
+a,b=input_ab
+a=int(a)
+b=int(b)
+greaterthen=a>b
+lesserthan=a<b
+equalto=a==b
+notequal=a!=b
+print("10>5:",greaterthen,",10<5:",lesserthan,",10==5:",equalto,",10!=5:",notequal,sep="")
+

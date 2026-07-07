@@ -1,0 +1,5 @@
+num_float=("3.16")
+num_float=float("3.16")
+print(num_float)
+num_float=int(3.16)
+print(num_float)
